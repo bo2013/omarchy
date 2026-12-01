@@ -1,4 +1,4 @@
-# Omarchy
+# Omarchy (modified by [@bo2013](https://github.com/bo2013))
 
 Omarchy is a beautiful, fun & agentic Linux distribution by DHH.
 
